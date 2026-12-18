@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+# Arquivo de secrets local da máquina do dev (li_at, etc.).
+.env
+# Overrides locais por ambiente (convenção do Vite) — nunca versionar.
+.env*.local
+.env.development
+.env.homolog
+.env.production
+build/
+dist/
+electron/release/
+*.egg-info/
+output/*
+!output/.gitkeep
+data/*.sqlite*
+*.session
+.claude/
+# Logs de build (artefatos transitórios do empacotamento).
+*.log
